@@ -2,9 +2,9 @@
   "name": "backend",
   "version": "1.0.0",
   "description": "",
-  "main": "dist/index.js",
+  "main": "dist/server.js",
   "scripts": {
-    "start": "npm run build && node .",
+    "start": "npm run build && node --env-file=.env .",
     "build": "tsc",
     "test": "vitest run"
   },
